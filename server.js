@@ -5,7 +5,7 @@
 // glasses bridge) and the reply comes back as JSON.
 //
 // Endpoints:
-//   GET  /               -> { "ok": true, "service": "wally-index-bridge", ... }
+//   GET  /               -> { "ok": true, "service": "muse-index-bridge", ... }
 //   POST /index-webhook  -> { "reply": "...", "transcript": "..." }
 //
 // Config (environment variables):
@@ -269,7 +269,7 @@ const server = http.createServer((req, res) => {
   if (req.method === "GET" && url.pathname === "/") {
     return sendJson(res, 200, {
       ok: true,
-      service: "wally-index-bridge",
+      service: "muse-index-bridge",
       endpoint: "POST /index-webhook",
       llm: Boolean(LLM_KEY) || process.env.WALLY_LLM_STUB === "1",
       signing: Boolean(INDEX_SECRET),

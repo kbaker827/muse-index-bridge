@@ -1,5 +1,5 @@
 {
-  "name": "wally-index-bridge",
+  "name": "muse-index-bridge",
   "version": "1.0.0",
   "description": "Standalone webhook service: Pebble Index 01 ring recordings -> Wally replies",
   "main": "server.js",

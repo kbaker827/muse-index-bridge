@@ -1,4 +1,4 @@
-# wally-index-bridge
+# muse-index-bridge
 
 A small standalone Node service that receives recordings from the **Pebble
 Index 01 ring** (through the Pebble phone app's webhook). It sends the
@@ -52,7 +52,7 @@ Never commit secrets. `.env` is git-ignored.
 ## Deploy on Render
 
 1. In Render, choose **New → Web Service** and connect this repo
-   (`kbaker827/wally-index-bridge`), branch `main`.
+   (`kbaker827/muse-index-bridge`), branch `main`.
 2. Runtime: **Node**. Build command: `npm install` (there are no
    dependencies, so it finishes immediately). Start command: `npm start`.
 3. Under **Environment**, add:
@@ -60,7 +60,7 @@ Never commit secrets. `.env` is git-ignored.
      `openssl rand -hex 32`.
    - `WALLY_LLM_API_KEY`: the Anthropic API key.
 4. Deploy. Then open `https://<service-name>.onrender.com/`. It should return
-   `{"ok":true,"service":"wally-index-bridge",...}` with `"llm":true` and
+   `{"ok":true,"service":"muse-index-bridge",...}` with `"llm":true` and
    `"signing":true`.
 
 Note: on an instance type that sleeps when idle, the first request after a

@@ -1,0 +1,10 @@
+{
+  "name": "wally-index-bridge",
+  "version": "1.0.0",
+  "description": "Standalone webhook service: Pebble Index 01 ring recordings -> Wally replies",
+  "main": "server.js",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}
